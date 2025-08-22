@@ -1,4 +1,4 @@
-from erb_collections.attribute import Attribute
+from collections.attribute import Attribute
 
 
 class Entity:

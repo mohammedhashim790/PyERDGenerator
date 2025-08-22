@@ -1,4 +1,4 @@
-from erb_collections import *
+from collections import *
 from erdBuilder import ERDBuilder
 
 if __name__ == "__main__":

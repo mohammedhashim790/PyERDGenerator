@@ -1,7 +1,7 @@
 from graphviz import Digraph
 
-from erb_collections.entity import Entity
-from erb_collections.relationship import Relationship
+from collections.entity import Entity
+from collections.relationship import Relationship
 
 
 class ERDBuilder:

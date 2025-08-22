@@ -1,6 +1,6 @@
 from enum import Enum
 
-from erb_collections.entity import Entity
+from collections.entity import Entity
 
 
 class Cardinality(Enum):
